@@ -15,7 +15,7 @@ const caveat = Caveat({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://github.com/yaseeradam/portfolio"),
+  metadataBase: new URL("https://yaseer.frontalminds.com.ng"),
   title: "Yaseer K Adam | Full-Stack & Mobile Software Engineer",
   description: "Portfolio of Yaseer K Adam - Full-Stack Developer & Mobile Engineer specializing in Next.js, React, Node.js, Flutter, and AI Systems.",
   keywords: ["Yaseer Adam", "Yaseer K Adam", "Full-Stack Developer", "Next.js", "React", "Flutter", "Software Engineer", "Portfolio"],
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Yaseer K Adam | Full-Stack & Mobile Software Engineer",
     description: "Portfolio of Yaseer K Adam - Crafting high performance web & mobile applications.",
-    url: "https://github.com/yaseeradam",
+    url: "https://yaseer.frontalminds.com.ng",
     siteName: "Yaseer Adam Portfolio",
     type: "website",
   },
