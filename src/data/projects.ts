@@ -647,6 +647,345 @@ export const projectsList: ProjectDetail[] = [
       },
     ],
   },
+  {
+    id: "facemark-attendance",
+    title: "FaceMark Biometric Attendance",
+    tagline: "Contactless AI face recognition attendance system with sub-second verification.",
+    categories: ["mobile", "web", "opensource"],
+    badge: { label: "AI & Biometrics", color: "text-cyan-400 bg-cyan-500/10 border-cyan-500/20" },
+    image: "/images/projects/facemark-waitlist.png",
+    screenshots: [
+      {
+        src: "/images/projects/facemark-waitlist.png",
+        caption: "FaceMark Landing & Early Access Waitlist — Contactless Attendance Platform",
+      },
+    ],
+    description:
+      "A contactless face recognition attendance platform built with Flutter and Next.js to eliminate manual roll-call logs and proxy attendance.",
+    fullOverview:
+      "FaceMark combines on-device facial recognition in Flutter with a web waitlist and management portal. Designed for schools and enterprises, it delivers sub-second contactless check-ins, anti-spoofing checks, and automated attendance reporting.",
+    role: "Lead Mobile & Full-Stack Engineer",
+    timeline: "2025",
+    client: "FrontalMinds / EdTech",
+    status: "Live Waitlist & Beta",
+    liveUrl: "https://facemark-waitlist.vercel.app",
+    githubUrl: "https://github.com/yaseeradam/face_mark",
+    metrics: [
+      { label: "Recognition Time", value: "< 1s" },
+      { label: "Waitlist Signups", value: "2,000+" },
+      { label: "Accuracy Rate", value: "99.9%" },
+      { label: "Check-In Mode", value: "Contactless" },
+    ],
+    tags: [
+      { name: "Flutter", iconKey: "flutter" },
+      { name: "Next.js", iconKey: "next" },
+      { name: "TypeScript", iconKey: "typescript" },
+      { name: "Tailwind CSS", iconKey: "tailwind" },
+    ],
+    features: [
+      {
+        title: "Sub-Second Face Recognition",
+        description:
+          "Instant contactless identity matching without physical fingerprint hardware or paper registers.",
+        iconName: "Sparkles",
+      },
+      {
+        title: "Anti-Proxy Verification",
+        description:
+          "Prevents buddy-punching and unauthorized check-ins through biometric liveness validation.",
+        iconName: "Shield",
+      },
+      {
+        title: "Cross-Platform Mobile & Web",
+        description:
+          "Flutter mobile capture client paired with a responsive Next.js web portal and waitlist.",
+        iconName: "Smartphone",
+      },
+      {
+        title: "Real-Time Attendance Sync",
+        description:
+          "Automatically logs timestamps and class/department attendance status to the cloud.",
+        iconName: "Activity",
+      },
+    ],
+    techStack: [
+      {
+        category: "Mobile & Biometrics",
+        items: [
+          { name: "Flutter", iconKey: "flutter" },
+          { name: "Dart", iconKey: "code" },
+        ],
+      },
+      {
+        category: "Web Portal",
+        items: [
+          { name: "Next.js", iconKey: "next" },
+          { name: "Tailwind CSS", iconKey: "tailwind" },
+          { name: "JavaScript", iconKey: "javascript" },
+        ],
+      },
+    ],
+    challenges: [
+      {
+        challenge: "Maintaining fast facial recognition performance across mid-range Android devices.",
+        solution:
+          "Optimized camera frame preprocessing and lightweight embedding extraction in the Flutter pipeline.",
+      },
+      {
+        challenge: "Preventing duplicate check-in events during continuous camera scanning.",
+        solution:
+          "Added cooldown debouncing and per-session attendance state locking.",
+      },
+    ],
+  },
+  {
+    id: "frontalminds-platform",
+    title: "FrontalMinds Digital Agency",
+    tagline: "Official corporate and AI solutions web platforms for FrontalMinds.",
+    categories: ["web", "opensource"],
+    badge: { label: "Agency & AI", color: "text-sky-400 bg-sky-500/10 border-sky-500/20" },
+    image: "/images/projects/official-frontalminds.png",
+    screenshots: [
+      {
+        src: "/images/projects/official-frontalminds.png",
+        caption: "FrontalMinds Official Portal — Web, Mobile & Cybersecurity Services",
+      },
+      {
+        src: "/images/projects/offfrontalminds.png",
+        caption: "FrontalMinds AI Solutions — Enterprise AI Engineering & Consulting",
+      },
+    ],
+    description:
+      "The official digital presence and AI solutions showcase for FrontalMinds, highlighting custom web development, mobile apps, cybersecurity, and AI consulting.",
+    fullOverview:
+      "Built with Next.js and TypeScript, the FrontalMinds web suite powers our software engineering agency's service catalog, interactive project showcases, AI consulting landing pages, and client onboarding workflows.",
+    role: "Founder & Lead Engineer",
+    timeline: "2024 – 2025",
+    client: "FrontalMinds Solutions",
+    status: "Live & Deployed",
+    liveUrl: "https://official-frontalminds.vercel.app",
+    githubUrl: "https://github.com/yaseeradam/official_frontalminds",
+    metrics: [
+      { label: "Core Verticals", value: "4+" },
+      { label: "Deployment", value: "Vercel Edge" },
+      { label: "Performance", value: "98+ Lighthouse" },
+      { label: "Stack", value: "Next.js / TS" },
+    ],
+    tags: [
+      { name: "Next.js", iconKey: "next" },
+      { name: "TypeScript", iconKey: "typescript" },
+      { name: "Tailwind CSS", iconKey: "tailwind" },
+      { name: "React", iconKey: "react" },
+    ],
+    features: [
+      {
+        title: "Interactive Service Showcase",
+        description:
+          "Presents website development, mobile app engineering, cybersecurity, and AI integration services.",
+        iconName: "Layers",
+      },
+      {
+        title: "AI Solutions Sub-Platform",
+        description:
+          "Dedicated consulting experience for businesses adopting custom LLM and automation workflows.",
+        iconName: "Sparkles",
+      },
+      {
+        title: "Responsive Dark & Light Themes",
+        description:
+          "Tailored visual identity across both corporate agency and enterprise AI portals.",
+        iconName: "Target",
+      },
+      {
+        title: "Fast Edge Delivery",
+        description:
+          "Static generation and optimized asset loading for instant global availability.",
+        iconName: "Zap",
+      },
+    ],
+    techStack: [
+      {
+        category: "Frontend",
+        items: [
+          { name: "Next.js", iconKey: "next" },
+          { name: "React", iconKey: "react" },
+          { name: "TypeScript", iconKey: "typescript" },
+          { name: "Tailwind CSS", iconKey: "tailwind" },
+        ],
+      },
+      {
+        category: "Deployment",
+        items: [
+          { name: "Vercel", iconKey: "next" },
+          { name: "Git & GitHub", iconKey: "git" },
+        ],
+      },
+    ],
+    challenges: [
+      {
+        challenge: "Unifying distinct corporate agency and AI consulting brands under a consistent engineering stack.",
+        solution:
+          "Shared modular Next.js component patterns while tailoring visual themes per audience.",
+      },
+    ],
+  },
+  {
+    id: "hand-text-ai",
+    title: "HandAI — Vision OCR Engine",
+    tagline: "FastAPI & Gemini Vision REST API for converting handwritten notes into structured documents.",
+    categories: ["web", "mobile", "opensource"],
+    badge: { label: "Python & AI API", color: "text-emerald-400 bg-emerald-500/10 border-emerald-500/20" },
+    image: "/images/projects/ai_marketing.png",
+    description:
+      "A cross-stack REST API and client ecosystem built with FastAPI, Pydantic V2, and Google Gemini Vision to transcribe handwriting into structured DOCX and PDF files.",
+    fullOverview:
+      "HandAI wraps a Gemini Vision OCR and document structuring engine inside a production-grade FastAPI backend with revocable X-API-Key authentication, enabling Flutter, React, and Next.js apps to digitize handwritten notes safely without exposing server API keys.",
+    role: "AI & Backend Architect",
+    timeline: "2025 – 2026",
+    client: "Open Source / Developer API",
+    status: "Active Development",
+    githubUrl: "https://github.com/yaseeradam/hand-textAI",
+    metrics: [
+      { label: "Backend", value: "FastAPI" },
+      { label: "Validation", value: "Pydantic V2" },
+      { label: "Clients", value: "Web & Flutter" },
+      { label: "Auth", value: "X-API-Key" },
+    ],
+    tags: [
+      { name: "Python", iconKey: "python" },
+      { name: "React", iconKey: "react" },
+      { name: "Flutter", iconKey: "flutter" },
+      { name: "TypeScript", iconKey: "typescript" },
+    ],
+    features: [
+      {
+        title: "Gemini Vision Handwriting OCR",
+        description:
+          "Extracts clean text, headings, and lists from photographed handwritten pages and whiteboards.",
+        iconName: "FileText",
+      },
+      {
+        title: "Server-Side Key Isolation",
+        description:
+          "Protects private Gemini credentials behind revocable client X-API-Key tokens.",
+        iconName: "Lock",
+      },
+      {
+        title: "DOCX & PDF Export Pipeline",
+        description:
+          "Formats transcribed notes into downloadable Word documents and print-ready PDFs.",
+        iconName: "Sparkles",
+      },
+      {
+        title: "Multi-Client SDK Ready",
+        description:
+          "Consumed seamlessly by both the React web studio and Flutter mobile companion app.",
+        iconName: "Code",
+      },
+    ],
+    techStack: [
+      {
+        category: "Backend API",
+        items: [
+          { name: "Python 3.13", iconKey: "python" },
+          { name: "FastAPI", iconKey: "python" },
+          { name: "Gemini Vision", iconKey: "ai" },
+        ],
+      },
+      {
+        category: "Clients",
+        items: [
+          { name: "React + Vite", iconKey: "react" },
+          { name: "Flutter", iconKey: "flutter" },
+          { name: "TypeScript", iconKey: "typescript" },
+        ],
+      },
+    ],
+    challenges: [
+      {
+        challenge: "Securing LLM API keys when distributing mobile and browser OCR clients.",
+        solution:
+          "Built a dedicated FastAPI gateway with Pydantic V2 request validation and per-client API key revocation.",
+      },
+    ],
+  },
+  {
+    id: "mlintex-shop-manager",
+    title: "Mlintex & Deputy Shop Manager",
+    tagline: "Offline-first multi-client Flutter store, inventory, and bookkeeping application.",
+    categories: ["mobile", "desktop", "opensource"],
+    badge: { label: "Flutter & Hive", color: "text-amber-400 bg-amber-500/10 border-amber-500/20" },
+    image: "/images/projects/ecommerce.png",
+    description:
+      "A white-label store and bookkeeping management app built with Flutter, Riverpod, Hive offline-first storage, and Firebase Cloud Sync.",
+    fullOverview:
+      "Mlintex is a multi-client white-label shop management architecture powering deployments like Deputy Enterprises and Iztex Group. Built with Flutter, Riverpod state management, Hive local NoSQL storage, and Firebase sync, it runs across Android, iOS, and Flutter Web PWA.",
+    role: "Mobile & Systems Architect",
+    timeline: "2025",
+    client: "Deputy Enterprises / Iztex Group",
+    status: "Production & Multi-Client",
+    githubUrl: "https://github.com/yaseeradam/mlintex",
+    metrics: [
+      { label: "Offline First", value: "Hive DB" },
+      { label: "Cloud Sync", value: "Firebase" },
+      { label: "State Mgmt", value: "Riverpod" },
+      { label: "Targets", value: "iOS / Android / Web" },
+    ],
+    tags: [
+      { name: "Flutter", iconKey: "flutter" },
+      { name: "Firebase", iconKey: "firebase" },
+      { name: "Git", iconKey: "git" },
+    ],
+    features: [
+      {
+        title: "Offline-First Hive Persistence",
+        description:
+          "Instant inventory lookups, sales recording, and ledger updates even without internet access.",
+        iconName: "Database",
+      },
+      {
+        title: "Multi-Client White-Label Core",
+        description:
+          "Upstream template architecture supporting branded client deployments (Deputy, Iztex) with shared core updates.",
+        iconName: "Layers",
+      },
+      {
+        title: "Firebase Cloud Synchronization",
+        description:
+          "Automatically reconciles offline sales and bookkeeping entries when connectivity is restored.",
+        iconName: "Zap",
+      },
+      {
+        title: "Cross-Platform PWA & Mobile",
+        description:
+          "Single Flutter codebase targeting Android, iOS, and installable Web PWA.",
+        iconName: "Smartphone",
+      },
+    ],
+    techStack: [
+      {
+        category: "Mobile & State",
+        items: [
+          { name: "Flutter", iconKey: "flutter" },
+          { name: "Dart / Riverpod", iconKey: "code" },
+        ],
+      },
+      {
+        category: "Storage & Sync",
+        items: [
+          { name: "Firebase", iconKey: "firebase" },
+          { name: "Hive Local DB", iconKey: "database" },
+        ],
+      },
+    ],
+    challenges: [
+      {
+        challenge: "Maintaining multiple branded client deployments without duplicating bug fixes.",
+        solution:
+          "Structured an upstream core repository (mlintex) with clean client configuration overlays for Deputy and Iztex.",
+      },
+    ],
+  },
 ];
 
 export function getProjectById(id: string): ProjectDetail | undefined {
