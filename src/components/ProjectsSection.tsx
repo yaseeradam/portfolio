@@ -132,34 +132,24 @@ export default function ProjectsSection() {
           </div>
         </div>
 
-        {/* Filter Navigation Tabs & Screenshots Link */}
-        <div className="flex flex-wrap items-center justify-between gap-3 pt-2">
-          <div className="flex flex-wrap items-center gap-2.5">
-            {filterTabs.map((tab) => {
-              const isActive = activeTab === tab.id;
-              return (
-                <button
-                  key={tab.id}
-                  onClick={() => setActiveTab(tab.id)}
-                  className={`px-5 py-2 rounded-full text-xs font-semibold transition-all duration-200 cursor-pointer ${
-                    isActive
-                      ? "bg-[#ff6200] text-white shadow-[0_0_18px_rgba(255,98,0,0.45)]"
-                      : "bg-[#111216] text-zinc-400 border border-white/10 hover:border-white/25 hover:text-white"
-                  }`}
-                >
-                  {tab.label}
-                </button>
-              );
-            })}
-          </div>
-
-          <Link
-            href="/screenshots"
-            className="px-4 py-2 rounded-full bg-[#111216] border border-white/10 hover:border-amber-500/40 text-xs font-semibold text-zinc-200 hover:text-[#FBA919] transition-all inline-flex items-center gap-1.5"
-          >
-            <span>Screenshots Gallery</span>
-            <ArrowRight className="w-3.5 h-3.5" />
-          </Link>
+        {/* Filter Navigation Tabs */}
+        <div className="flex flex-wrap items-center gap-2.5 pt-2">
+          {filterTabs.map((tab) => {
+            const isActive = activeTab === tab.id;
+            return (
+              <button
+                key={tab.id}
+                onClick={() => setActiveTab(tab.id)}
+                className={`px-5 py-2 rounded-full text-xs font-semibold transition-all duration-200 cursor-pointer ${
+                  isActive
+                    ? "bg-[#ff6200] text-white shadow-[0_0_18px_rgba(255,98,0,0.45)]"
+                    : "bg-[#111216] text-zinc-400 border border-white/10 hover:border-white/25 hover:text-white"
+                }`}
+              >
+                {tab.label}
+              </button>
+            );
+          })}
         </div>
 
         {/* Main Section: 6 Projects Grid (Left) + Sidebar Widgets (Right) */}
