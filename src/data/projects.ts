@@ -139,8 +139,28 @@ export const projectsList: ProjectDetail[] = [
     tagline: "Enterprise cloud school management suite with ZKTeco K40 biometric turnstiles and WhatsApp parent alerts.",
     categories: ["web", "desktop", "opensource"],
     badge: { label: "SaaS & Biometrics", color: "text-indigo-400 bg-indigo-500/10 border-indigo-500/20" },
-    image: "/images/projects/academyhub-gate.png",
+    image: "/images/projects/academyhub-dashboard.jpg",
     screenshots: [
+      {
+        src: "/images/projects/academyhub-dashboard.jpg",
+        caption: "AcademyHub Admin Dashboard — Live System Metrics, Students, Teachers & Classes",
+      },
+      {
+        src: "/images/projects/academyhub-login.jpg",
+        caption: "Multi-Role Authentication Portal — Staff, Parent & Student Access",
+      },
+      {
+        src: "/images/projects/academyhub-teachers.jpg",
+        caption: "Teaching Staff Registry — Subject Allocations & ZKTeco K40 Biometric IDs",
+      },
+      {
+        src: "/images/projects/academyhub-scores.jpg",
+        caption: "Score Entry Sheet — CA1, CA2, Exam Grading & Automated Grade Computation",
+      },
+      {
+        src: "/images/projects/academyhub-rollcall.jpg",
+        caption: "Real-Time Attendance Console — 2×2 Touch Controls with Instant Auto-Save",
+      },
       {
         src: "/images/projects/academyhub-gate.png",
         caption: "Live Gate Monitor — Real-Time ZKTeco K40 Biometric Turnstile Punch Stream",
@@ -156,10 +176,6 @@ export const projectsList: ProjectDetail[] = [
       {
         src: "/images/projects/academygate-home.png",
         caption: "AcademyGate v2.0 — Live SSE Turnstile Kiosk Console",
-      },
-      {
-        src: "/images/projects/academyhub-presentation.png",
-        caption: "MyAcademy Multi-Platform Cloud School Suite Overview",
       },
     ],
     description:
