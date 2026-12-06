@@ -739,103 +739,18 @@ export const projectsList: ProjectDetail[] = [
     ],
   },
   {
-    id: "frontalminds-platform",
-    title: "FrontalMinds Digital Agency",
-    tagline: "Official corporate and AI solutions web platforms for FrontalMinds.",
-    categories: ["web", "opensource"],
-    badge: { label: "Agency & AI", color: "text-sky-400 bg-sky-500/10 border-sky-500/20" },
-    image: "/images/projects/official-frontalminds.png",
-    screenshots: [
-      {
-        src: "/images/projects/official-frontalminds.png",
-        caption: "FrontalMinds Official Portal — Web, Mobile & Cybersecurity Services",
-      },
-      {
-        src: "/images/projects/offfrontalminds.png",
-        caption: "FrontalMinds AI Solutions — Enterprise AI Engineering & Consulting",
-      },
-    ],
-    description:
-      "The official digital presence and AI solutions showcase for FrontalMinds, highlighting custom web development, mobile apps, cybersecurity, and AI consulting.",
-    fullOverview:
-      "Built with Next.js and TypeScript, the FrontalMinds web suite powers our software engineering agency's service catalog, interactive project showcases, AI consulting landing pages, and client onboarding workflows.",
-    role: "Founder & Lead Engineer",
-    timeline: "2024 – 2025",
-    client: "FrontalMinds Solutions",
-    status: "Live & Deployed",
-    liveUrl: "https://official-frontalminds.vercel.app",
-    githubUrl: "https://github.com/yaseeradam/official_frontalminds",
-    metrics: [
-      { label: "Core Verticals", value: "4+" },
-      { label: "Deployment", value: "Vercel Edge" },
-      { label: "Performance", value: "98+ Lighthouse" },
-      { label: "Stack", value: "Next.js / TS" },
-    ],
-    tags: [
-      { name: "Next.js", iconKey: "next" },
-      { name: "TypeScript", iconKey: "typescript" },
-      { name: "Tailwind CSS", iconKey: "tailwind" },
-      { name: "React", iconKey: "react" },
-    ],
-    features: [
-      {
-        title: "Interactive Service Showcase",
-        description:
-          "Presents website development, mobile app engineering, cybersecurity, and AI integration services.",
-        iconName: "Layers",
-      },
-      {
-        title: "AI Solutions Sub-Platform",
-        description:
-          "Dedicated consulting experience for businesses adopting custom LLM and automation workflows.",
-        iconName: "Sparkles",
-      },
-      {
-        title: "Responsive Dark & Light Themes",
-        description:
-          "Tailored visual identity across both corporate agency and enterprise AI portals.",
-        iconName: "Target",
-      },
-      {
-        title: "Fast Edge Delivery",
-        description:
-          "Static generation and optimized asset loading for instant global availability.",
-        iconName: "Zap",
-      },
-    ],
-    techStack: [
-      {
-        category: "Frontend",
-        items: [
-          { name: "Next.js", iconKey: "next" },
-          { name: "React", iconKey: "react" },
-          { name: "TypeScript", iconKey: "typescript" },
-          { name: "Tailwind CSS", iconKey: "tailwind" },
-        ],
-      },
-      {
-        category: "Deployment",
-        items: [
-          { name: "Vercel", iconKey: "next" },
-          { name: "Git & GitHub", iconKey: "git" },
-        ],
-      },
-    ],
-    challenges: [
-      {
-        challenge: "Unifying distinct corporate agency and AI consulting brands under a consistent engineering stack.",
-        solution:
-          "Shared modular Next.js component patterns while tailoring visual themes per audience.",
-      },
-    ],
-  },
-  {
     id: "hand-text-ai",
     title: "HandAI — Vision OCR Engine",
     tagline: "FastAPI & Gemini Vision REST API for converting handwritten notes into structured documents.",
     categories: ["web", "mobile", "opensource"],
     badge: { label: "Python & AI API", color: "text-emerald-400 bg-emerald-500/10 border-emerald-500/20" },
-    image: "/images/projects/ai_marketing.png",
+    image: "/images/projects/handai-home.png",
+    screenshots: [
+      {
+        src: "/images/projects/handai-home.png",
+        caption: "HandAI Studio — Intelligent Handwriting OCR Canvas, Saved Vault & Developer API Hub",
+      },
+    ],
     description:
       "A cross-stack REST API and client ecosystem built with FastAPI, Pydantic V2, and Google Gemini Vision to transcribe handwriting into structured DOCX and PDF files.",
     fullOverview:
