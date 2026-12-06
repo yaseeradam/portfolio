@@ -66,6 +66,13 @@ export default function ProjectNavbar({
 
         {/* Right Actions */}
         <div className="hidden md:flex items-center gap-3">
+          <Link
+            href="/screenshots"
+            className="px-4 py-2 rounded-full bg-white/5 hover:bg-white/10 border border-white/10 hover:border-white/20 text-zinc-200 font-semibold text-xs transition-all"
+          >
+            Screenshots
+          </Link>
+
           {liveUrl && (
             <a
               href={liveUrl}

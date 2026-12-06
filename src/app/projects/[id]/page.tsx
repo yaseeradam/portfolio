@@ -21,12 +21,14 @@ import {
 } from "lucide-react";
 import { GithubIcon } from "@/components/icons/GithubIcon";
 import {
+  projectsList,
   getProjectById,
   getAllProjectIds,
   getAdjacentProjects,
 } from "@/data/projects";
 import { TechIconBadge, FeatureIcon } from "@/components/ProjectTechIcon";
 import ProjectNavbar from "@/components/ProjectNavbar";
+import ScreenshotGallery from "@/components/ScreenshotGallery";
 import Footer from "@/components/Footer";
 
 export async function generateStaticParams() {
@@ -197,6 +199,18 @@ export default async function ProjectDetailPage({
             <div className="absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-[#0c0d12] via-[#0c0d12]/40 to-transparent pointer-events-none" />
           </div>
         </section>
+
+        {/* Multi-Screen Gallery (when available) */}
+        {project.screenshots && project.screenshots.length > 0 && (
+          <ScreenshotGallery
+            items={project.screenshots.map((s) => ({
+              src: s.src,
+              caption: s.caption,
+              projectTitle: project.title,
+              projectId: project.id,
+            }))}
+          />
+        )}
 
         {/* Performance & Impact Metrics Bar */}
         <section className="grid grid-cols-2 md:grid-cols-4 gap-4">
@@ -394,10 +408,10 @@ export default async function ProjectDetailPage({
               More Case Studies
             </h3>
             <Link
-              href="/#projects"
+              href="/projects"
               className="text-xs font-semibold text-[#FBA919] hover:underline"
             >
-              View All 6 Projects
+              View All {projectsList.length} Projects
             </Link>
           </div>
 

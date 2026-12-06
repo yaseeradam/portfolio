@@ -9,6 +9,7 @@ export default function ContactSection() {
   const [formState, setFormState] = useState({ name: "", email: "", message: "" });
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [isSubmitted, setIsSubmitted] = useState(false);
+  const [submitError, setSubmitError] = useState<string | null>(null);
   const [copiedEmail, setCopiedEmail] = useState(false);
 
   const emailAddress = "yaseeradam@gmail.com";
@@ -19,17 +20,34 @@ export default function ContactSection() {
     setTimeout(() => setCopiedEmail(false), 2500);
   };
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     if (!formState.name || !formState.email || !formState.message) return;
 
     setIsSubmitting(true);
-    setTimeout(() => {
-      setIsSubmitting(false);
+    setSubmitError(null);
+    try {
+      const res = await fetch("/api/contact", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(formState),
+      });
+      const data = await res.json();
+      if (!res.ok) {
+        setSubmitError(data.error || "Failed to send message.");
+        return;
+      }
+      if (data.mode === "mailto" && data.mailtoUrl) {
+        window.location.href = data.mailtoUrl;
+      }
       setIsSubmitted(true);
       setFormState({ name: "", email: "", message: "" });
       setTimeout(() => setIsSubmitted(false), 5000);
-    }, 1200);
+    } catch {
+      setSubmitError("Network error. Please email yaseeradam@gmail.com directly.");
+    } finally {
+      setIsSubmitting(false);
+    }
   };
 
   return (
@@ -181,6 +199,10 @@ export default function ContactSection() {
                     className="w-full px-4 py-3.5 rounded-2xl bg-white/[0.03] border border-white/10 text-white placeholder-zinc-500 focus:outline-none focus:border-orange-500/60 focus:ring-1 focus:ring-orange-500/60 transition-all text-sm resize-none"
                   />
                 </div>
+
+                {submitError && (
+                  <p className="text-xs text-red-400 font-medium">{submitError}</p>
+                )}
 
                 <button
                   type="submit"

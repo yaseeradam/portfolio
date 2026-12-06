@@ -1,12 +1,14 @@
 "use client";
 
 import React, { useState, useEffect } from "react";
+import Link from "next/link";
 import { Download, Menu, X, Sun } from "lucide-react";
 
 const navItems = [
   { label: "Home", href: "#home" },
   { label: "Skills", href: "#skills" },
   { label: "Projects", href: "#projects" },
+  { label: "Screenshots", href: "/screenshots" },
 ];
 
 export default function Navbar() {
@@ -18,7 +20,9 @@ export default function Navbar() {
     const handleScroll = () => {
       setScrolled(window.scrollY > 20);
 
-      const sections = navItems.map((item) => item.href.substring(1));
+      const sections = navItems
+        .filter((item) => item.href.startsWith("#"))
+        .map((item) => item.href.substring(1));
       const scrollPosition = window.scrollY + 120;
 
       for (const section of sections) {
@@ -61,22 +65,24 @@ export default function Navbar() {
         {/* Center Nav Links */}
         <nav className="hidden md:flex items-center gap-8">
           {navItems.map((item) => {
-            const isActive = activeSection === item.href.substring(1);
-            return (
-              <a
-                key={item.label}
-                href={item.href}
-                className={`relative py-1 text-sm font-medium transition-colors duration-200 ${
-                  isActive
-                    ? "text-[#FBA919] font-semibold"
-                    : "text-zinc-300 hover:text-white"
-                }`}
-              >
+            const isHash = item.href.startsWith("#");
+            const isActive = isHash && activeSection === item.href.substring(1);
+            const classes = `relative py-1 text-sm font-medium transition-colors duration-200 ${
+              isActive
+                ? "text-[#FBA919] font-semibold"
+                : "text-zinc-300 hover:text-white"
+            }`;
+            return isHash ? (
+              <a key={item.label} href={item.href} className={classes}>
                 {item.label}
                 {isActive && (
                   <span className="absolute -bottom-1 left-0 right-0 h-[2px] bg-[#FBA919] rounded-full shadow-[0_0_8px_rgba(251,169,25,0.6)]" />
                 )}
               </a>
+            ) : (
+              <Link key={item.label} href={item.href} className={classes}>
+                {item.label}
+              </Link>
             );
           })}
         </nav>
@@ -115,16 +121,27 @@ export default function Navbar() {
       {/* Mobile Drawer */}
       {mobileMenuOpen && (
         <div className="md:hidden border-b border-white/10 bg-[#0a0a0a] px-6 py-6 space-y-4">
-          {navItems.map((item) => (
-            <a
-              key={item.label}
-              href={item.href}
-              onClick={() => setMobileMenuOpen(false)}
-              className="block text-sm font-semibold text-zinc-300 hover:text-orange-400 py-1"
-            >
-              {item.label}
-            </a>
-          ))}
+          {navItems.map((item) =>
+            item.href.startsWith("#") ? (
+              <a
+                key={item.label}
+                href={item.href}
+                onClick={() => setMobileMenuOpen(false)}
+                className="block text-sm font-semibold text-zinc-300 hover:text-orange-400 py-1"
+              >
+                {item.label}
+              </a>
+            ) : (
+              <Link
+                key={item.label}
+                href={item.href}
+                onClick={() => setMobileMenuOpen(false)}
+                className="block text-sm font-semibold text-zinc-300 hover:text-orange-400 py-1"
+              >
+                {item.label}
+              </Link>
+            )
+          )}
           <div className="pt-4 border-t border-white/10 flex items-center gap-3">
             <a
               href="/resume.pdf"
