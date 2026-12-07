@@ -901,6 +901,97 @@ export const projectsList: ProjectDetail[] = [
       },
     ],
   },
+  {
+    id: "goni-dahir-quran",
+    title: "Goni Dahir Quran Audio",
+    tagline: "Flutter mobile app for streaming and downloading 60 Surahs in canonical Hafs 'an 'Asim recitation.",
+    categories: ["mobile", "opensource"],
+    badge: { label: "Flutter Mobile", color: "text-emerald-400 bg-emerald-500/10 border-emerald-500/20" },
+    image: "/images/projects/goni-dahir-quran.png",
+    screenshots: [
+      {
+        src: "/images/projects/goni-dahir-quran.png",
+        caption: "Goni Dahir Idris Maiduguri — Official Quran Audio App & Play Store Identity",
+      },
+    ],
+    description:
+      "A high-performance Flutter Quran audio application delivering 60 Surahs by Goni Dahir Idris Maiduguri with instant HTTPS streaming, offline downloads, lock-screen controls, and bilingual search.",
+    fullOverview:
+      "Built following clean MVVM architecture with Flutter 3.35+, just_audio, just_audio_background, Provider, and Dio, Goni Dahir Quran Audio delivers the serene recitations of Borno reciter Goni Dahir Idris Maiduguri in canonical Hafs 'an 'Asim. Features dual-mode streaming and offline caching, sleep timer with gradual fade, 0.5x–2.0x playback speed, and diacritic-insensitive Arabic, Hausa, and English search.",
+    role: "Lead Mobile Engineer",
+    timeline: "2026",
+    client: "FrontalMinds / Open Source",
+    status: "Released (v1.0.0 APK)",
+    liveUrl: "https://quran.academyhub.com.ng/Goni_Dahir_Quran.apk",
+    githubUrl: "https://github.com/yaseeradam/goni-dahir-quran",
+    metrics: [
+      { label: "Surahs Included", value: "60" },
+      { label: "Playback Speed", value: "0.5x–2.0x" },
+      { label: "Offline Mode", value: "100%" },
+      { label: "Android Support", value: "API 21+" },
+    ],
+    tags: [
+      { name: "Flutter", iconKey: "flutter" },
+      { name: "Dart", iconKey: "code" },
+      { name: "Git", iconKey: "git" },
+    ],
+    features: [
+      {
+        title: "Dual-Mode Streaming & Offline Engine",
+        description:
+          "Stream 60 Surahs over HTTPS CDN via just_audio or download tracks with Dio for 100% offline playback.",
+        iconName: "Zap",
+      },
+      {
+        title: "Background & Lock Screen Controls",
+        description:
+          "Full Android MediaSession and foregroundService integration for seamless playback from lock screen or notifications.",
+        iconName: "Smartphone",
+      },
+      {
+        title: "Smart Bilingual Search",
+        description:
+          "Diacritic-insensitive Arabic search (normalizing Tashkeel, Alif, Hamza) alongside Hausa and English transliteration.",
+        iconName: "Compass",
+      },
+      {
+        title: "Sleep Timer & Storage Inspector",
+        description:
+          "Configurable sleep timers (15m–2h) with gradual fade, variable speed (0.5x–2.0x), and per-Surah cache management.",
+        iconName: "Database",
+      },
+    ],
+    techStack: [
+      {
+        category: "Mobile Framework",
+        items: [
+          { name: "Flutter 3.35+", iconKey: "flutter" },
+          { name: "Dart 3.8+", iconKey: "code" },
+          { name: "Provider (MVVM)", iconKey: "code" },
+        ],
+      },
+      {
+        category: "Audio & Networking",
+        items: [
+          { name: "just_audio", iconKey: "flutter" },
+          { name: "Dio HTTP / Cache", iconKey: "code" },
+          { name: "Git & GitHub", iconKey: "git" },
+        ],
+      },
+    ],
+    challenges: [
+      {
+        challenge: "Ensuring uninterrupted background and lock-screen Quran audio playback across Android battery optimizations.",
+        solution:
+          "Configured just_audio_background with Android MediaSession, FOREGROUND_SERVICE_MEDIA_PLAYBACK, and WAKE_LOCK permissions.",
+      },
+      {
+        challenge: "Supporting instant Surah lookup across Arabic script with varying diacritics as well as Hausa and English names.",
+        solution:
+          "Implemented a diacritic-stripping Arabic normalizer alongside multi-language transliteration indexing.",
+      },
+    ],
+  },
 ];
 
 export function getProjectById(id: string): ProjectDetail | undefined {
