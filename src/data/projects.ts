@@ -907,11 +907,19 @@ export const projectsList: ProjectDetail[] = [
     tagline: "Flutter mobile app for streaming and downloading 60 Surahs in canonical Hafs 'an 'Asim recitation.",
     categories: ["mobile", "opensource"],
     badge: { label: "Flutter Mobile", color: "text-emerald-400 bg-emerald-500/10 border-emerald-500/20" },
-    image: "/images/projects/goni-dahir-quran.png",
+    image: "/images/projects/goni-dahir-showcase.webp",
     screenshots: [
       {
+        src: "/images/projects/goni-dahir-showcase.webp",
+        caption: "Goni Dahir Quran Audio — Surah Catalog, Offline Downloads & Audio Player",
+      },
+      {
+        src: "/images/projects/goni-dahir-player.webp",
+        caption: "Audio Player Sheet — Waveform Seeker, Playback Speed & Sleep Timer",
+      },
+      {
         src: "/images/projects/goni-dahir-quran.png",
-        caption: "Goni Dahir Idris Maiduguri — Official Quran Audio App & Play Store Identity",
+        caption: "Goni Dahir Idris Maiduguri — Official Play Store Feature Graphic",
       },
     ],
     description:
